@@ -1,4 +1,4 @@
-# turkish-hyphenator
+# Turkish Hyphenator
 
 TDK-aligned Turkish hyphenation patterns (`hyph_tr_TR.dic`) for Hunspell/libhyphen and LibreOffice, generated deterministically by `tools/generate_hyph.py`.
 
