@@ -1,0 +1,116 @@
+word	expected	category	note
+araba	ara-ba	min_right	TDK allows 2-letter final syllable
+evde	ev-de	min_right	TDK allows 2-letter final syllable
+gitti	git-ti	min_right	TDK allows 2-letter final syllable
+geldi	gel-di	min_right	TDK allows 2-letter final syllable
+kalemle	ka-lem-le	min_right	2-letter final syllable -le
+kitapta	ki-tap-ta	min_right	2-letter final syllable -ta
+okumak	oku-mak	min_left	Forbid single leading letter o-
+uçurtma	uçurt-ma	min_left	TDK example: forbid u-
+müdafaa	mü-da-faa	min_right	TDK example: forbid trailing -a
+müdafaası	mü-da-fa-a-sı	hiatus	Vowel hiatus before consonant
+ilkokul	il-ko-kul	compound	TDK example: follow syllable rules, not morphology
+başöğretmen	ba-şöğ-ret-men	compound	TDK example: follow syllable rules, not morphology
+hanımeli	ha-nı-me-li	compound	Compound word hyphenation
+açıköğretim	açı-köğ-re-tim	compound	Compound word hyphenation
+karayolu	ka-ra-yo-lu	compound	Compound word hyphenation
+bilgisayar	bil-gi-sa-yar	basic	Standard multi-syllable
+programlama	prog-ram-la-ma	basic	Standard multi-syllable with loan onset
+aslanapa	as-la-na-pa	basic	Standard VC-CV and V-CV
+gelecek	ge-le-cek	ecek_fix	Regression from legacy 2e2cek. rule
+gidecek	gi-de-cek	ecek_fix	Regression from legacy 2e2cek. rule
+edecek	ede-cek	ecek_fix	Regression from legacy 2e2cek. rule
+verecek	ve-re-cek	ecek_fix	Regression from legacy 2e2cek. rule
+bilecek	bi-le-cek	ecek_fix	Regression from legacy 2e2cek. rule
+seçecek	se-çe-cek	ecek_fix	Regression from legacy 2e2cek. rule
+gelecektir	ge-le-cek-tir	ecek_fix	Non-final -ecek
+saat	sa-at	hiatus	Vowel hiatus
+saati	sa-a-ti	hiatus	V3V2 regression fix
+faiz	fa-iz	hiatus	Vowel hiatus
+faizi	fa-i-zi	hiatus	V3V2 regression fix
+şiir	şi-ir	hiatus	Vowel hiatus
+şiiri	şi-i-ri	hiatus	V3V2 regression fix
+aile	ai-le	hiatus	Forbid single leading a-
+ailesi	ai-le-si	hiatus	V3V2 regression fix
+teori	te-o-ri	hiatus	V3V2 regression fix
+daire	da-i-re	hiatus	V3V2 regression fix
+maaş	ma-aş	hiatus	Vowel hiatus
+maaşı	ma-a-şı	hiatus	V3V2 regression fix
+şair	şa-ir	hiatus	Vowel hiatus
+şairi	şa-i-ri	hiatus	V3V2 regression fix
+inşaat	in-şa-at	hiatus	Vowel hiatus
+inşaatı	in-şa-a-tı	hiatus	V3V2 regression fix
+kooperatif	ko-o-pe-ra-tif	hiatus	V3V2 regression fix
+muayene	mu-a-ye-ne	hiatus	V3V2 regression fix
+kâğıt	kâ-ğıt	circumflex	Circumflex a
+kâğıdı	kâ-ğı-dı	circumflex	Circumflex a
+âlem	âlem	circumflex	Leading single vowel blocked
+âlemi	âle-mi	circumflex	Circumflex a
+hâlâ	hâ-lâ	circumflex	Circumflex a
+millî	mil-lî	circumflex	Circumflex i
+resmî	res-mî	circumflex	Circumflex i
+kârı	kâ-rı	circumflex	Circumflex a
+âdeti	âde-ti	circumflex	Circumflex a
+türk	türk	turk_fix	Monosyllable
+türkçe	türk-çe	turk_fix	With RIGHTHYPHENMIN 2
+türklük	türk-lük	turk_fix	Standard
+turkuaz	tur-ku-az	turk_fix	Regression from legacy tu4r4k1 rule
+turkish	tur-kish	turk_fix	Regression from legacy tu4r4k1 rule
+strateji	stra-te-ji	onset	Initial 3-consonant onset str-
+stres	stres	onset	Initial 3-consonant onset str- (monosyllable)
+sprey	sprey	onset	Initial 3-consonant onset spr- (monosyllable)
+skleroz	skle-roz	onset	Initial 3-consonant onset skl-
+program	prog-ram	loanword	TDK rule: last consonant before vowel starts next syllable
+profesör	pro-fe-sör	loanword	Standard loanword
+kontrol	kont-rol	loanword	TDK rule: last consonant starts next syllable
+santral	sant-ral	loanword	TDK rule: last consonant starts next syllable
+elektrik	elekt-rik	loanword	TDK rule: last consonant starts next syllable
+endüstri	en-düst-ri	loanword	TDK rule: last consonant starts next syllable
+enstrüman	enst-rü-man	loanword	TDK rule: last consonant starts next syllable
+ekspres	eksp-res	loanword	TDK rule: last consonant starts next syllable
+ekstra	ekst-ra	loanword	TDK rule: last consonant starts next syllable
+tren	tren	loanword	Monosyllable
+kral	kral	loanword	Monosyllable
+kraliyet	kra-li-yet	loanword	Standard loanword
+spor	spor	loanword	Monosyllable
+plan	plan	loanword	Monosyllable
+psikoloji	psi-ko-lo-ji	loanword	Initial ps- onset
+psikolog	psi-ko-log	loanword	Initial ps- onset
+spiker	spi-ker	loanword	Initial sp- onset
+stadyum	stad-yum	loanword	Initial st- onset
+skandal	skan-dal	loanword	Initial sk- onset
+taksi	tak-si	loanword	Standard
+İstanbul	İs-tan-bul	proper	Turkish capital dotted İ folding
+İzmir	İz-mir	proper	Turkish capital dotted İ folding
+Iğdır	Iğ-dır	proper	Turkish capital dotless I folding
+Isparta	Is-par-ta	proper	Turkish capital dotless I folding
+Türkiye	Tür-ki-ye	proper	Proper noun
+Ankara	An-ka-ra	proper	Proper noun
+Diyarbakır	Di-yar-ba-kır	proper	Proper noun
+Türkiye'nin	Tür-ki-ye'nin	apostrophe	No orphan apostrophe
+Türkiye'deki	Tür-ki-ye'de-ki	apostrophe	No orphan apostrophe
+Ankara'da	An-ka-ra'da	apostrophe	No orphan apostrophe
+İstanbul'u	İs-tan-bul'u	apostrophe	Keep consonant l with bul
+İstanbul'da	İs-tan-bul'da	apostrophe	No orphan apostrophe
+Ahmet'in	Ah-met'in	apostrophe	Keep consonant t with met
+Kemal'e	Ke-mal'e	apostrophe	Keep consonant l with mal
+Türk'ün	Türk'ün	apostrophe	No split before/after apostrophe
+Kur'an	Kur'an	apostrophe	No split around internal apostrophe
+Türkiye’nin	Tür-ki-ye’nin	apostrophe	Typographic curly apostrophe U+2019
+İstanbul’u	İs-tan-bul’u	apostrophe	Typographic curly apostrophe U+2019
+sarımtırak	sa-rım-tı-rak	mtrak	Standard TDK spelling
+sarımtrak	sa-rım-trak	mtrak	Preserved -mtrak rule
+yeşilimtrak	ye-şi-lim-trak	mtrak	Preserved -mtrak rule
+yapabileceğimiz	ya-pa-bi-le-ce-ği-miz	agglutinative	Long inflected form
+çekoslovakyalılaştıramadıklarımızdan	çe-kos-lo-vak-ya-lı-laş-tı-ra-ma-dık-la-rı-mız-dan	agglutinative	Classic long Turkish word
+bilgisayarlarımızdaki	bil-gi-sa-yar-la-rı-mız-da-ki	agglutinative	Long inflected form
+gerçekleştirilebilmektedir	ger-çek-leş-ti-ri-le-bil-mek-te-dir	agglutinative	Long inflected form
+ağaç	ağaç	soft_g	Forbid leading single vowel a-
+dağa	da-ğa	soft_g	Soft g starts syllable
+öğretmen	öğ-ret-men	soft_g	Soft g closes syllable
+bağlantı	bağ-lan-tı	soft_g	Soft g closes syllable
+yoğurt	yo-ğurt	soft_g	Soft g starts syllable
+yağmur	yağ-mur	soft_g	Soft g closes syllable
+sağlık	sağ-lık	soft_g	Soft g closes syllable
+doğru	doğ-ru	soft_g	Soft g closes syllable
+eğitim	eği-tim	soft_g	Forbid leading single vowel e-
