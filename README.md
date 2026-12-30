@@ -22,6 +22,10 @@ make build   # Deterministically regenerate hyph_tr_TR.dic
 make test    # Run TDK hyphenation regression suite against baseline
 ```
 
+## Reporting problems
+
+Please report problems in the [extension repository](https://github.com/Turkish-Language-Tools/libreoffice-turkish-extension/issues/new/choose), which collects reports for all components.
+
 ## Licensing
 
 - This repository and `hyph_tr_TR.dic`: **Mozilla Public License v2.0 (MPL-2.0)** (relicensed from GPL-3.0 with permission of the author on 23.12.2026) — see [LICENSE.md](LICENSE.md).
